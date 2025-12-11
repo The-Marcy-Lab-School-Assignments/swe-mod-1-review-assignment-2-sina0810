@@ -13,3 +13,17 @@ const bookInventory = {
 
 // Part B: Calculate and log the total number of books across all titles (should be 15)
 // Hint: You'll need a variable to keep track of the running total as you loop through the keys
+const everyBooks = Object.keys(bookInventory)
+
+for (let i = 0; i < everyBooks.length; i++){
+  const everybook = everyBooks[i]
+  const bookCount = bookInventory[everybook]
+  console.log(`${everybook}: ${bookCount} copies available`)
+}
+let count = 0
+for (let i = 0; i < everyBooks.length; i++){
+    const everybook = everyBooks[i]
+  const bookCount = bookInventory[everybook]
+  count += bookCount
+}
+console.log(count)
